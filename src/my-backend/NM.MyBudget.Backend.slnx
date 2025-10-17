@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/NM.MyBudget.Backend.Domain/NM.MyBudget.Backend.Domain.csproj" />
+  <Project Path="src/NM.MyBudget.Backend.Application/NM.MyBudget.Backend.Application.csproj" />
+</Solution>
